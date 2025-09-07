@@ -87,7 +87,7 @@ class _NotesListScreenState extends State<NotesListScreen> {
                     onPressed: () => _deleteNote(n.id!),
                   ),
                 ),
-              );
+              );                                                   
             },
           );
         },
